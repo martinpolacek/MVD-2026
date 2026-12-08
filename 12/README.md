@@ -2,7 +2,7 @@
 
 Závěrečný projekt na poslední dva týdny semestru. Je to soutěž: každý den můžete odevzdat předpovědi a hned vidíte své skóre na žebříčku.
 
-**Kdo soutěž vyhraje, má odpuštěnou zkoušku.**
+**První tři místa dostanou známku bez zkoušky: 1. místo jedničku, 2. místo dvojku, 3. místo trojku.**
 
 - Soutěž: **https://mvd-soutez.taila3ecdd.ts.net**
 - Termín: **úterý 5. 1. 2027 ve 23:59**
@@ -110,9 +110,15 @@ Rozhoduje přesnost (podíl správně určených oborů) na **skryté** části 
 |---|---|
 | alespoň 86 % | splněno |
 | alespoň 90 % | vyřešeno |
-| 1. místo na skrytém žebříčku | **odpuštěná zkouška** |
+| 1. místo na skrytém žebříčku | **známka 1 bez zkoušky** |
+| 2. místo | **známka 2 bez zkoušky** |
+| 3. místo | **známka 3 bez zkoušky** |
 
-Při shodě rozhoduje dřívější odevzdání. Výhra i hodnocení platí jen s kódem a zprávou v repozitáři, ze kterých jde výsledek zopakovat.
+Známku za umístění dostane jen ten, kdo má aspoň splněno (86 %). Za 2. a 3. místo známku přijmout nemusíte. Kdo chce lepší, jde normálně na zkoušku.
+
+Při shodě rozhoduje dřívější odevzdání. Umístění i hodnocení platí jen s kódem a zprávou v repozitáři, ze kterých jde výsledek zopakovat.
+
+**Každý musí umět své řešení podrobně vysvětlit**: proč zvolil daný postup, jak funguje každý krok kódu a co z výsledků plyne. Kdo své řešení vysvětlit nedokáže, nemá úlohu splněnou a nemá nárok ani na známku za umístění.
 
 Zpráva (README ve vašem repozitáři) je krátká a obsahuje:
 
